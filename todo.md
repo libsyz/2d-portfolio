@@ -7,8 +7,9 @@
 [!] Music Vol Adjustment - BGM is too loud
 [X] Make sure sound is on start
 [X] Eliminate Gamepad from Tutorial png and reposition
-[ ] Fix Dialogues
-[ ] Make sure you start at the menu 
+[X] Fix Dialogues
+[X] Add Super.So URL 
+[X] Make sure you start at the menu 
 
 [ ] Test Runs
 [ ] Improve Notion Page

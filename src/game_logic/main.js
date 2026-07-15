@@ -1076,4 +1076,4 @@ k.scene('thank-you', async () => {
 
 })
 
-k.go('intro', 'player_spawn');
+k.go('main', 'player_spawn');
